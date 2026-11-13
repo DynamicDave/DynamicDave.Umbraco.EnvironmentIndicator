@@ -8,7 +8,7 @@ export type EnvironmentInfoModel = {
     environmentName: string;
     label: string;
     color: string;
-    host?: string | null;
+    host?: null | string;
     umbracoVersion: string;
 };
 
